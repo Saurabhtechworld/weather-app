@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>3D Weather App</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- 3D Canvas -->
+  <canvas id="bg"></canvas>
+
+  <div class="min-h-screen p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto">
+
+      <!-- TOP BAR -->
+      <div class="glass top-bar">
+
+        <h1 class="logo">
+          3D Weather
+        </h1>
+
+        <div class="search-container">
+
+          <input
+            type="text"
+            id="cityInput"
+            placeholder="Search city..."
+          />
+
+          <button id="searchBtn">
+            <i class="fas fa-search"></i>
+          </button>
+
+          <button id="locationBtn">
+            <i class="fas fa-location-dot"></i>
+          </button>
+
+          <button id="unitBtn">
+            °F
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- MAIN WEATHER -->
+      <div class="glass weather-main">
+
+        <div class="left">
+
+          <h2 id="cityName">Delhi</h2>
+
+          <p id="dateTime"></p>
+
+          <div class="temp-box">
+
+            <img id="weatherIcon" src="">
+
+            <div>
+
+              <h1 id="temp">28°</h1>
+
+              <p id="condition">Sunny</p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="details-grid">
+
+          <div class="glass detail-card">
+            <span>Feels Like</span>
+            <h3 id="feelsLike">--</h3>
+          </div>
+
+          <div class="glass detail-card">
+            <span>Humidity</span>
+            <h3 id="humidity">--</h3>
+          </div>
+
+          <div class="glass detail-card">
+            <span>Wind</span>
+            <h3 id="wind">--</h3>
+          </div>
+
+          <div class="glass detail-card">
+            <span>UV Index</span>
+            <h3 id="uv">--</h3>
+          </div>
+
+          <div class="glass detail-card">
+            <span>Visibility</span>
+            <h3 id="visibility">--</h3>
+          </div>
+
+          <div class="glass detail-card">
+            <span>Pressure</span>
+            <h3 id="pressure">--</h3>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- HOURLY -->
+      <h2 class="section-title">
+        Hourly Forecast
+      </h2>
+
+      <div
+        id="hourlyForecast"
+        class="hourly-container">
+      </div>
+
+      <!-- 3 DAY -->
+      <h2 class="section-title">
+        3-Day Forecast
+      </h2>
+
+      <div
+        id="forecastContainer"
+        class="forecast-container">
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
